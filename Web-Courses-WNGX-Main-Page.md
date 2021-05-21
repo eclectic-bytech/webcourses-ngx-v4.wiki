@@ -17,4 +17,4 @@ Compiled version in Laravel's `/public` requires its own copy of `config.json` r
 
 #### Problem diagnosing
 
-configService applies [assetsImage()](https://github.com/eclectic-bytech/webcourses-ngx-v4/blob/fd44f75131090b18a7066de558720f116aae02b7/resources/frontend/webcourses/src/app/core/services/config/config.service.ts#L43) to generate paths that work on local dev and remotes. When assetsPath is mis-configured, images will not show.
+[config.service](https://github.com/eclectic-bytech/webcourses-ngx-v4/blob/fd44f75131090b18a7066de558720f116aae02b7/resources/frontend/webcourses/src/app/core/services/config/config.service.ts) applies [assetsImage()](https://github.com/eclectic-bytech/webcourses-ngx-v4/blob/fd44f75131090b18a7066de558720f116aae02b7/resources/frontend/webcourses/src/app/core/services/config/config.service.ts#L43) to generate paths that work on local dev and remotes. When assetsPath is mis-configured, images will not show.
