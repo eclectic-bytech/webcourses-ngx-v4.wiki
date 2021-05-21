@@ -8,4 +8,4 @@ Compiled version in Laravel's `/public` requires its own copy of `config.json` r
 
 #### Problem diagnosing
 
-configService applies assetsImage() to generate paths that work on local and remote dev. When assetsPath is mis-configured, images will not show.
+configService applies assetsImage() to generate paths that work on local dev and remotes. When assetsPath is mis-configured, images will not show.
