@@ -1,3 +1,12 @@
+### Introduction
+
+Angular source files are in `/resources/frontend/webcourses`.  
+Compiled version is in `/public/webcourses`. After installation, copy `/public/webcourses/assets/config.default.json` into `/public/config.json`.
+
+
+***
+
+
 ### Configuration
 
 `src/app/assets/config.json` is used when running live compile on the fly.  
