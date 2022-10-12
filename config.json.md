@@ -1,6 +1,4 @@
 # Intro
-  
-_**Updated October 12, 2022**_  
 
 ## config.json at localhost:4200 (Angular compile in watch mode)  
 
