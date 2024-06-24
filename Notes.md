@@ -1,4 +1,4 @@
-# 24-06-2024
+# Chapter settings 24-06-2024
 
 Table `chapters`, `settings` field expected format (optional, null if no changes to default setup):
 
